@@ -6,10 +6,11 @@ A hardware monitor for Windows with a cyberpunk look. It shows temperatures, loa
 
 Version 0.1, updated December 25, 2026, about 75 MB. For 64-bit PCs with Windows 10 or 11.
 
-New in this update, at the bottom of the Dashboard:
+New in this update:
 
-- **Speed test:** it shows the location, address and speed of each test server. One test can use several hundred MB, so be careful if your internet plan has a limit.
-- **Live view of your connection:** your provider's name, ping, lost packets and dropouts. If you have a Starlink dish, the numbers are for the whole house.
+- **Speed test:** at the bottom of the Dashboard. It checks the closest test servers one at a time, shows each one's location, address and speed, and then tests with the fastest. It uses all available bandwidth, which isn't good for a large network, so only use it on your personal network. One test can use several hundred MB, so be careful if your internet plan has a limit.
+- **Live view of your connection:** next to the speed test, with your provider's name, ping, lost packets and dropouts. If you have a Starlink dish, the numbers are for the whole house.
+- **Tutorial:** the first time you open this version, it shows what each part does. You can see it again from Settings.
 
 Already have Blackbox? `READ ME FIRST.txt` in the zip explains how to update it. Your settings are kept.
 
