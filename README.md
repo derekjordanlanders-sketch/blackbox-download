@@ -1,10 +1,17 @@
 # Blackbox
 
-A hardware monitor for Windows with a cyberpunk look. It shows temperatures, loads, power and fan speeds, and has overlays for your games with FPS, ping and more.
+A hardware monitor for Windows with a cyberpunk look. It shows temperatures, loads, power and fan speeds, tests your internet speed, and has overlays for your games with FPS, ping and more.
 
 ## [Download Blackbox.zip](https://github.com/derekjordanlanders-sketch/blackbox-download/raw/main/Blackbox.zip)
 
-Version 0.1, about 75 MB. For 64-bit PCs with Windows 10 or 11.
+Version 0.1, updated December 25, 2026, about 75 MB. For 64-bit PCs with Windows 10 or 11.
+
+New in this update, at the bottom of the Dashboard:
+
+- **Speed test:** it shows the location, address and speed of each test server. One test can use several hundred MB, so be careful if your internet plan has a limit.
+- **Live view of your connection:** your provider's name, ping, lost packets and dropouts. If you have a Starlink dish, the numbers are for the whole house.
+
+Already have Blackbox? `READ ME FIRST.txt` in the zip explains how to update it. Your settings are kept.
 
 ## Setting it up
 
@@ -13,12 +20,12 @@ Version 0.1, about 75 MB. For 64-bit PCs with Windows 10 or 11.
 3. Open `Blackbox.exe`. Windows may warn that the publisher is unknown, because the app isn't signed. Only continue if you trust the person who sent you here. Then choose **More info**, **Run anyway**.
 4. If Blackbox asks to set up sensors, choose **Set it up** and approve the Windows prompt. That gives it admin rights and installs [PawnIO](https://pawnio.eu), a separate free driver it needs for CPU temperature and motherboard fan speeds.
 
-`READ ME FIRST.txt` in the folder explains the rest, including how to update an older copy and how to remove Blackbox.
+`READ ME FIRST.txt` in the folder explains the rest, including how to remove Blackbox.
 
 ## Good to know
 
 - **Fans:** leave the Fans tab on Automatic until you know which fan is which. Slowing a liquid cooling pump can overheat your processor.
-- **Privacy:** Blackbox doesn't send your data anywhere. It only goes online to download the sensor driver after you agree, and to measure your ping while an overlay shows it.
+- **Privacy:** Blackbox doesn't send your data anywhere. It goes online to download the sensor driver after you agree, to check your connection with a tiny message once a second, to find out your provider's name, and to test your speed when you ask. `READ ME FIRST.txt` says exactly what goes where.
 - **No guarantees:** this is a personal project, shared as it is. It has been tested on one PC.
 
 Blackbox uses parts made by others. Their licenses are in the `Licenses` folder inside the zip.
